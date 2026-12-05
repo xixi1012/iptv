@@ -200,7 +200,7 @@ https://rthklive1-lh.akamaihd.net/i/rthk31_1@167495/master.m3u8
 #EXTINF:-1 group-title="台湾",龙华偶像
 https://cdn8.163189.xyz/live/lhox/stream.m3u8
 #EXTINF:-1 group-title="港澳台",纬来体育
-https://epg.pw/stream/8855a9936e37e608a0ec8a014cce1673dee9c5d68d560da376cc92e5edef2b25.m3u8
+http://dassby.qqff.top:99/live/辽宁体育/index.m3u8
 #EXTINF:-1 group-title="台湾",民视
 https://master.tucableip.com/ftvhd/index.m3u8
 #EXTINF:-1 group-title="台湾",龙华日韩
@@ -216,7 +216,7 @@ http://php.jdshipin.com/TVOD/iptv.php?id=viutv
 #EXTINF:-1 group-title="香港",Pet Club TV
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-petclub-samsungnz/playlist.m3u8
 #EXTINF:-1 group-title="香港",HBO
-http://31.43.191.125:8080/restream/restream/34571
+http://45.171.64.30:6060/play/a00k/index.m3u8
 #EXTINF:-1 group-title="香港",HOY 77
 http://php.jdshipin.com/TVOD/iptv.php?id=hoytv
 #EXTINF:-1 group-title="香港",SPOTV 1
@@ -228,7 +228,7 @@ http://88.212.15.50/live/test_food_network_atk_tv/playlist.m3u8
 #EXTINF:-1 group-title="香港",beIN SPORTS 1
 http://tv.cloudcdn.me:80/live.ts?channelId=93748&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="香港",beIN SPORTS 2
-http://31.43.191.125:8080/restream/restream/34648
+http://tv.cloudcdn.me:80/live.ts?channelId=133114&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="香港",beIN SPORTS 3
 http://mtayeh.ottb.xyz/live/774710333494/659822672281/58579.ts
 #EXTINF:-1 group-title="香港",CGTN English
@@ -236,11 +236,9 @@ http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
 #EXTINF:-1 group-title="香港",Now NEWS 新聞台
 http://psyl11.dyndns.tv:35451/live/axdynowtream/fSlawNmh15/23.ts
 #EXTINF:-1 group-title="香港",SPOTV 2
-http://31.43.191.125:8080/restream/restream/34663
+http://tv.cloudcdn.me:80/live.ts?channelId=133046&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="澳门",澳门综艺
 https://cdn6.cc.cd/163189/amzy
-#EXTINF:-1 group-title="台湾",BBC Lifestyle
-http://31.43.191.125:8080/restream/restream/34623
 #EXTINF:-1 group-title="台湾",MOMO亲子台
 http://37.27.111.214:8080/live/3/hls.m3u8
 #EXTINF:-1 group-title="台湾",东森美洲
