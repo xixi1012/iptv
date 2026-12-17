@@ -228,7 +228,7 @@ http://tv.cloudcdn.me:80/live.ts?channelId=93748&uid=10223&deviceMac=00:1A:79:07
 #EXTINF:-1 group-title="香港",beIN SPORTS 2
 http://tv.cloudcdn.me:80/live.ts?channelId=133114&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="香港",beIN SPORTS 3
-http://31.43.191.125:8080/restream/restream/34632
+http://tv.cloudcdn.me:80/live.ts?channelId=133115&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="香港",CGTN English
 http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
 #EXTINF:-1 group-title="香港",Now NEWS 新聞台
@@ -259,5 +259,3 @@ http://107.150.60.122/live/cctv5hd.m3u8
 https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
 #EXTINF:-1 group-title="台湾",Supreme Master TV
 https://lbs-us1.suprememastertv.com/720p.m3u8
-#EXTINF:-1 group-title="台湾",BBC Lifestyle
-http://31.43.191.125:8080/restream/restream/34623
