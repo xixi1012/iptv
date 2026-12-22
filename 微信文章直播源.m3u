@@ -1,0 +1,267 @@
+#EXTM3U
+#EXTINF:-1,非凡新闻
+http://167.88.62.43:64018/0.ts
+#EXTINF:-1,美食星球
+http://167.88.62.43:64017/0.ts
+#EXTINF:-1,中视箐采
+http://167.88.62.43:64009/0.ts
+#EXTINF:-1,中视经典
+http://167.88.62.43:64008/0.ts
+#EXTINF:-1,中天新闻
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
+#EXTINF:-1,中天新闻
+http://dev.sugonedu.com:8081/live/999ztxw.m3u8
+#EXTINF:-1,寰宇新闻
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv
+#EXTINF:-1,海峡卫视
+https://168.sryze.cc/163189/hxws
+#EXTINF:-1,华丽翡翠台
+https://cdn3.indevs.in/stream/live/hlt/
+#EXTINF:-1,Astro AOD
+https://cdn3.indevs.in/stream/live/aod/
+#EXTINF:-1,Astro AEC
+https://cdn3.indevs.in/stream/live/aec/
+#EXTINF:-1,Astro欢喜台
+https://cdn3.indevs.in/stream/live/hxt/
+#EXTINF:-1,爱奇艺
+https://cdn3.indevs.in/stream/live/iqiyi/
+#EXTINF:-1,天映频道
+https://cdn3.indevs.in/stream/live/typd/
+#EXTINF:-1,天映经典
+https://cdn3.indevs.in/stream/live/ccm/
+#EXTINF:-1,广东体育
+https://2.fast.hidns.vip/163189/gdty
+#EXTINF:-1,龙华电影
+https://8.fast.hidns.vip/163189/lhdy
+#EXTINF:-1,龙华经典
+https://8.fast.hidns.vip/163189/lhjd
+#EXTINF:-1,龙华偶像
+https://8.fast.hidns.vip/163189/lhox
+#EXTINF:-1,龙华日韩
+https://8.fast.hidns.vip/163189/lhrh
+#EXTINF:-1,龙华戏剧
+https://8.fast.hidns.vip/163189/lhxj
+#EXTINF:-1,龙华洋片
+https://8.fast.hidns.vip/163189/lhyp
+#EXTINF:-1,龙华卡通
+https://8.fast.hidns.vip/163189/lhkt
+#EXTINF:-1,中国国际教育1
+http://play.cec-tv.com.cn/channel/cec-tv1.m3u8
+#EXTINF:-1,中国国际教育2
+http://play.cec-tv.com.cn/channel/cec-tv2.m3u8
+#EXTINF:-1,中国国际教育3
+http://play.cec-tv.com.cn/channel/cec-tv3.m3u8
+#EXTINF:-1,中国国际教育4
+http://play.cec-tv.com.cn/channel/cec-tv4.m3u8
+#EXTINF:-1,EBS+ 1
+https://ebsonair.ebs.co.kr/plus1familypc/familypc1m/playlist.m3u8
+#EXTINF:-1,Korean Music
+http://live.kytv.co.kr:8080/hls/stream.m3u8
+#EXTINF:-1,MTV 90's
+http://185.189.225.157/mtv90s/index.m3u8
+#EXTINF:-1,MTV Hits
+http://185.189.225.157/MTVHits/index.m3u8
+#EXTINF:-1,Animal Planet
+http://41.205.93.154/ANIMALPLANET/index.m3u8
+#EXTINF:-1,FOX Business
+http://41.205.93.154/FOXBUSINESS/index.m3u8
+#EXTINF:-1,ESPN
+http://41.205.93.154/ESPN/index.m3u8
+#EXTINF:-1,MSNBC
+http://41.205.93.154:80/MSNBC/index.m3u8
+#EXTINF:-1,STAR SPORTS
+http://41.205.93.154/STARSPORTS1/index.m3u8
+#EXTINF:-1,ABC News
+http://41.205.93.154/ABC/index.m3u8
+#EXTINF:-1,bravo
+http://41.205.93.154/BRAVO/index.m3u8
+#EXTINF:-1,广州新闻
+http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3
+#EXTINF:-1,广州综合
+http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8
+#EXTINF:-1,广州影视
+http://tencentplay.gztv.com/live/yingshi.m3u8?txSecret=1bd3a1082ab5b89f48c1bff9a3760da4&txTime=18d57929bd4
+#EXTINF:-1,广州南国都市
+http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4
+#EXTINF:-1,Animal Planet
+http://212.102.60.231:80/Animal_Planet/index.m3u8
+#EXTINF:-1,MTV Live
+http://212.102.60.231:80/MTV_LIVE/index.m3u8
+#EXTINF:-1,HGTV
+http://212.102.60.231:80/HGTV/index.m3u8
+#EXTINF:-1,CINEMAX
+http://212.102.60.231:80/CINEMAX/index.m3u8
+#EXTINF:-1,National Geographic Wild
+http://212.102.60.231:80/Nat_Geo_Wild/index.m3u8
+#EXTINF:-1,National Geographic
+http://212.102.60.231:80/National_Geographic/index.m3u8
+#EXTINF:-1,Travel Channel
+http://212.102.60.231:80/Travel_Channel/index.m3u8
+#EXTINF:-1,VH1
+http://212.102.60.231:80/VH1/index.m3u8
+#EXTINF:-1,Showtime
+http://212.102.60.231:80/SHOWTIME/index.m3u8
+#EXTINF:-1,HBO
+http://212.102.60.231:80/HBO/index.m3u8
+#EXTINF:-1,News Action
+http://212.102.60.231:80/NEWS_NATION/index.m3u8
+#EXTINF:-1,MTV
+http://212.102.60.231:80/MTV/index.m3u8
+#EXTINF:-1,HBO 2
+http://212.102.60.231/HBO_2/index.m3u8
+#EXTINF:-1,HBO FAMILY
+http://212.102.60.231/HBO_FAMILY/index.m3u8
+#EXTINF:-1,NBA TV
+http://212.102.60.231/NBA_TV/index.m3u8
+#EXTINF:-1,Lifetime
+http://212.102.60.231/LIFETIME/index.m3u8
+#EXTINF:-1,nick jr.
+http://212.102.60.231/NICK_JR/index.m3u8
+#EXTINF:-1,浙江钱江
+https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
+#EXTINF:-1,浙江经济生活
+https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
+#EXTINF:-1,浙江综合
+https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
+#EXTINF:-1,浙江影视娱乐
+https://ali-m-l.cztv.com/channels/lantian/channel005/1080p.m3u8
+#EXTINF:-1,浙江新闻
+https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
+#EXTINF:-1,浙江少儿
+https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
+#EXTINF:-1,浙江国际
+https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
+#EXTINF:-1,浙江之江记录
+https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
+#EXTINF:-1,ABC News
+https://content.uplynk.com/channel/3324f2467c414329b3b0cc5cd987b6be.m3u8
+#EXTINF:-1,Action Hollywood Movies
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
+#EXTINF:-1,Al Jazeera 半岛电视台 卡塔尔
+http://live-hls-web-aje.getaj.net/AJE/01.m3u8
+#EXTINF:-1,aMC 电影
+https://5def33c73f084e11a19ca77697d6b413.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_AMCPresents/playlist.m3u8
+#EXTINF:-1,AMC Thrillers 电影
+https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/playlist.m3u8
+#EXTINF:-1,arirang Korea
+http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1,arirang Korea
+http://amdlive.ctnd.com.edgesuite.net:80/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8
+#EXTINF:-1,astro AWANI 马来西亚
+https://d2idp3hzkhjpih.cloudfront.net/out/v1/4b85d9c2bf97413eb0c9fd875599b837/index.m3u8
+#EXTINF:-1,BBC America
+http://208.86.19.13:81/34.stream/index.m3u8
+#EXTINF:-1,BBC America
+https://d2vnbkvjbims7j.cloudfront.net/containerA/LTN/playlist.m3u8
+#EXTINF:-1,BBC news 英国
+https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
+#EXTINF:-1,Bloomberg 美国
+https://www.bloomberg.com/media-manifest/streams/phoenix-us.m3u8
+#EXTINF:-1,Bloomberg 亚洲
+https://www.bloomberg.com/media-manifest/streams/asia.m3u8
+#EXTINF:-1,Boxing TV
+https://1180885077.rsc.cdn77.org/HLS/BOXINGTV.m3u8
+#EXTINF:-1,CBN News 美国
+https://bcovlive-a.akamaihd.net/re8d9f611ee4a490a9bb59e52db91414d/us-east-1/734546207001/playlist.m3u8
+#EXTINF:-1,CBS News 美国
+https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
+#EXTINF:-1,CBS News 美国
+https://dai.google.com/linear/hls/event/Sid4xiTQTkCT1SLu6rjUSQ/master.m3u8
+#EXTINF:-1,CBS Mixible (ET)
+https://dai.google.com/linear/hls/event/xrVrJYTmTfitfXBQfeZByQ/master.m3u8
+#EXTINF:-1,CBS Sports
+https://dai.google.com/linear/hls/event/GxrCGmwST0ixsrc_QgB6qw/master.m3u8
+#EXTINF:-1,CNA 新加坡
+https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
+#EXTINF:-1,DW 德国
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream05/streamPlaylist.m3u8
+#EXTINF:-1,EWTN 宗教
+https://cdn3.wowza.com/1/QjRzVXJtVml5SUVx/WGJRSWxz/hls/live/playlist.m3u8
+#EXTINF:-1,Fashion TV
+https://fash1043.cloudycdn.services/slive/ftv_ftv_midnite_k1y_27049_midnite_secr_108_hls.smil/playlist.m3u8
+#EXTINF:-1,Fashion TV Midnite
+https://fash1043.cloudycdn.services/slive/ftv_ftv_midnite_k1y_27049_midnite_secr_108_hls.smil/chunklist_b3628000_t64MTA4MHA=.m3u8
+#EXTINF:-1,Fite TV
+https://4d362f8e.wurl.com/U3BvcnRzVFZfUEZMTU1BX0hMUw/playlist.m3u8
+#EXTINF:-1,Global NEWS 加拿大
+https://live.corusdigitaldev.com/groupa/live/48a5882b-a1ec-42d7-bfd7-6c2739e737da/live.isml/.m3u8
+#EXTINF:-1,Horror Machine
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/horrormachine/playlist.m3u8
+#EXTINF:-1,INDIA TODAY
+https://feeds.intoday.in/hltapps/api/master.m3u8
+#EXTINF:-1,NDIA TODAY
+https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8
+#EXTINF:-1,Kids TV
+https://jansonmedia-kidstv-1-us.xiaomi.wurl.tv/playlist.m3u8
+#EXTINF:-1,KMTV 3 News Now OMAHA
+https://content.uplynk.com/channel/328d1434fb51476cb6567c74d5b2cc70.m3u8
+#EXTINF:-1,Kordia TV 音乐
+https://ptvlive.kordia.net.nz/out/v1/3fc2254c865a457c8d7fbbce227a2aae/index.m3u8
+#EXTINF:-1,M2o 音乐
+https://streamcdnb2-4c4b867c89244861ac216426883d1ad0.msvdn.net:443/live/S62628868/uhdWBlkC1AoO/chunklist_b2428000.m3u8
+#EXTINF:-1,mix fm 音乐
+http://strm.mixlive.eu/mixfm/tracks-v3a1/mono.m3u8
+#EXTINF:-1,MOTO AMERICA TV
+https://1422977263.rsc.cdn77.org/HLS/MOTOAMERICA_SCTE_Max.m3u8
+#EXTINF:-1,MOVIE SPHERE
+https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8
+#EXTINF:-1,MTV Hits
+http://45.88.92.3/tr3_MTVHits_SD/index.m3u8?token=test
+#EXTINF:-1,NBC Home
+https://nbculocallive.akamaized.net/hls/live/2037096/lx/use1.m3u8
+#EXTINF:-1,New Movies 韩国电影
+https://bd281c27a16f4a7fb4a88260378e8082.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung_NewMovies/playlist.m3u8
+#EXTINF:-1,New Movies 韩国电影
+https://7732c5436342497882363a8cd14ceff4.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/Plex_NewMovies/playlist.m3u8
+#EXTINF:-1,NEWSMAX 美国
+https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
+#EXTINF:-1,NINJA Kidz TV
+https://playworksdigital-ninjakidztv-1-eu.xiaomi.wurl.tv/playlist.m3u8
+#EXTINF:-1,Real Madrid 皇马足球俱乐部
+https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
+#EXTINF:-1,Real Wild 新西兰
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-realwildnz-samsungnz/playlist.m3u8
+#EXTINF:-1,Red Bull TV
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+#EXTINF:-1,Red Bull TV
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_6660.m3u8
+#EXTINF:-1,Rush by AMC 电影
+https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/playlist.m3u8
+#EXTINF:-1,Russia Today 俄罗斯
+https://rt-glb.rttv.com/dvr/rtnews/playlist.m3u8
+#EXTINF:-1,Russia Today 俄罗斯
+https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8
+#EXTINF:-1,Russia Today Documentary 俄罗斯
+https://rt-rtd.rttv.com/dvr/rtdoc/playlist.m3u8
+#EXTINF:-1,SBS 韩国
+http://61.82.49.4:1935/live/_definst_/tv.stream/chunklist_w432889607.m3u8
+#EXTINF:-1,Schwab Network 财经
+https://tdameritrade-distro.amagi.tv/playlist.m3u8
+#EXTINF:-1,Story TV
+https://2-fss-1.streamhoster.com/pl_122/206858-4412976-1/chunklist.m3u8
+#EXTINF:-1,TAIWAN PLUS
+https://bcovlive-a.akamaihd.net/rce33d845cb9e42dfa302c7ac345f7858/ap-northeast-1/6282251407001/playlist.m3u8
+#EXTINF:-1,The Weather Channel
+https://db691j6te7mt4.cloudfront.net/out/v1/f65bdb9d5ac1498ba700027b5ca8a383/index_5.m3u8
+#EXTINF:-1,TNT 体育频道 美国
+https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_3564000.m3u8
+#EXTINF:-1,Travel 4K
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/4k-travel-tv/manifest.m3u8
+#EXTINF:-1,True History
+https://dai.google.com/linear/hls/event/IhMDzQa-SGCpF12Em4b3jg/master.m3u8
+#EXTINF:-1,tv Peru
+https://cdnhd.iblups.com/hls/777b4d4cc0984575a7d14f6ee57dbcaf.m3u8
+#EXTINF:-1,V2Beat 音乐
+https://abr.de1se01.v2beat.live/playlist.m3u8
+#EXTINF:-1,WildEarth
+https://wildearth-plex.amagi.tv/master.m3u8
+#EXTINF:-1,WildEarth
+https://wildearth-plex.amagi.tv/masterR1080p.m3u8
+#EXTINF:-1,World Poker Tour
+https://d3w4n3hhseniak.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/WPT-DistroTV/150.m3u8
+#EXTINF:-1,Xplore
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/samsungin-xplore-samsungin/playlist.m3u8
+#EXTINF:-1,Xplore
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00111-hearstmediaprod-xploreintlnl-samsungnl/playlist.m3u8
+#EXTINF:-1,Yahoo Finance (雅虎财经 英文频道)
+https://d1ewctnvcwvvvu.cloudfront.net/playlist.m3u8
