@@ -233,17 +233,3 @@ https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CG
 https://lbs-us1.suprememastertv.com/720p.m3u8
 #EXTINF:-1 group-title="台湾",BBC Lifestyle
 http://31.43.191.125:8080/restream/restream/34623
-#EXTINF:-1 tvg-id="HOY76.hk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a5/HOY_76_%282026%29.png" group-title="香港",HOY 76
-http://70.39.201.210/gatt/?id=gat%3A%3Ahoy76
-#EXTINF:-1 tvg-id="HOY78.hk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/44/HOY_78_%282026%29.png" group-title="香港",HOY 78
-http://70.39.201.210/gatt/?id=gat%3A%3Ahoy78
-#EXTINF:-1 tvg-id="nowBaoguMovies.hk@SD" tvg-logo="https://i.imgur.com/3BnztrM.png" group-title="香港",now Baogu Movies
-http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y
-#EXTINF:-1 tvg-id="EBCMovie.tw@SD" tvg-logo="https://i.imgur.com/wCHFqoD.png" group-title="台湾",EBC Movie
-http://70.39.201.210/gatt/?id=gat%3A%3Aebc-movie
-#EXTINF:-1 tvg-id="EBCVariety.tw@SD" tvg-logo="https://i.imgur.com/H0lfVpg.png" group-title="台湾",EBC Variety
-http://70.39.201.210/gatt/?id=gat%3A%3Aebc-metro
-#EXTINF:-1 tvg-id="VideolandMaxTV.tw@SD" tvg-logo="https://i.imgur.com/YGOpkiy.png" group-title="台湾",Videoland Max TV
-http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-yule
-#EXTINF:-1 tvg-id="VideolandMovie.tw@SD" tvg-logo="https://i.imgur.com/nrurO3e.png" group-title="台湾",Videoland Movie
-http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-movie
