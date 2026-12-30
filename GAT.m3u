@@ -158,7 +158,7 @@ http://www.dalitv.com.tw:4568/live/dali/index.m3u8
 #EXTINF:-1 group-title="台湾",ROCK Entertainment
 https://stream.rockantenne.de/rockantenne/stream/mp3
 #EXTINF:-1 group-title="台湾",HGTV
-https://i.mjh.nz/.r/sky-hgtv.m3u8
+http://88.212.15.50/live/test_hgtv_hevc_25p/playlist.m3u8
 #EXTINF:-1 group-title="台湾",Lifetime
 http://170.83.16.50/LIFETIME/index.m3u8
 #EXTINF:-1 group-title="台湾",Smithsonian Channel
@@ -198,15 +198,15 @@ http://88.212.15.50/live/test_food_network_atk_tv/playlist.m3u8
 #EXTINF:-1 group-title="香港",beIN SPORTS 1
 http://tv.cloudcdn.me:80/live.ts?channelId=93748&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="香港",beIN SPORTS 2
-http://tv.cloudcdn.me:80/live.ts?channelId=133114&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://31.43.191.125:8080/restream/restream/34648
 #EXTINF:-1 group-title="香港",beIN SPORTS 3
-http://tv.cloudcdn.me:80/live.ts?channelId=133115&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://31.43.191.125:8080/restream/restream/34632
 #EXTINF:-1 group-title="香港",CGTN English
 http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
 #EXTINF:-1 group-title="香港",Now NEWS 新聞台
 http://psyl11.dyndns.tv:35451/live/axdynowtream/fSlawNmh15/23.ts
 #EXTINF:-1 group-title="香港",SPOTV 2
-http://tv.cloudcdn.me:80/live.ts?channelId=133046&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://31.43.191.125:8080/restream/restream/34663
 #EXTINF:-1 group-title="澳门",澳门综艺
 https://cdn6.cc.cd/163189/amzy
 #EXTINF:-1 group-title="台湾",MOMO亲子台
@@ -215,8 +215,6 @@ http://37.27.111.214:8080/live/3/hls.m3u8
 http://38.64.72.148/hls/modn/list/2016/playlist.m3u8
 #EXTINF:-1 group-title="台湾",东森超视
 http://38.64.72.148/hls/modn/list/2013/chunklist0.m3u8
-#EXTINF:-1 group-title="台湾",中天新闻
-http://app.kds666.top:5566/api.php?id=1&s=3
 #EXTINF:-1 group-title="台湾",中视
 http://37.27.111.214:8080/live/7/hls.m3u8
 #EXTINF:-1 group-title="台湾",台视
