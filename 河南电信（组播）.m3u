@@ -1,0 +1,211 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="中央四套" tvg-name="中央四套" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO4.jpg" group-title="央视",中央四套
+http://10.10.1.1:8686/rtp/239.16.10.128:2000
+#EXTINF:-1 tvg-id="中央五套" tvg-name="中央五套" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO5.jpg" group-title="央视",中央五套
+http://10.10.1.1:8686/rtp/239.16.10.132:2000
+#EXTINF:-1 tvg-id="中央七套" tvg-name="中央七套" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO7.jpg" group-title="央视",中央七套
+http://10.10.1.1:8686/rtp/239.16.10.130:2000
+#EXTINF:-1 tvg-id="中央九套" tvg-name="中央九套" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO9.jpg" group-title="央视",中央九套
+http://10.10.1.1:8686/rtp/239.16.10.103:2000
+#EXTINF:-1 tvg-id="中央十二套" tvg-name="中央十二套" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO12.jpg" group-title="央视",中央十二套
+http://10.10.1.1:8686/rtp/239.16.10.110:2000
+#EXTINF:-1 tvg-id="中央新闻" tvg-name="中央新闻" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO13.jpg" group-title="央视",中央新闻
+http://10.10.1.1:8686/rtp/239.16.10.111:2000
+#EXTINF:-1 tvg-id="中央少儿" tvg-name="中央少儿" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO14.jpg" group-title="央视",中央少儿
+http://10.10.1.1:8686/rtp/239.16.10.112:2000
+#EXTINF:-1 tvg-id="CCTV16-4K" tvg-name="CCTV16-4K" tvg-logo="http://dx-epg.hnnrtv.com:32779/telecomS/live_logo/20220125/0125000608593040787.jpg" group-title="央视",CCTV16-4K
+http://10.10.1.1:8686/rtp/239.16.10.69:2000
+#EXTINF:-1 tvg-id="中央十七套" tvg-name="中央十七套" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO17.jpg" group-title="央视",中央十七套
+http://10.10.1.1:8686/rtp/239.16.10.129:2000
+#EXTINF:-1 tvg-id="中国教育-1" tvg-name="中国教育-1" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO19.jpg" group-title="央视",中国教育-1
+http://10.10.1.1:8686/rtp/239.16.10.12:2000
+#EXTINF:-1 tvg-id="CCTV-4K" tvg-name="CCTV-4K" tvg-logo="http://dx-epg.hnnrtv.com:32779/public/live_logo/20240315/03151053091006168908.jpg" group-title="央视",CCTV-4K
+http://10.10.1.1:8686/rtp/239.16.11.1:2000
+#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO31.jpg" group-title="卫视",河南卫视
+http://10.10.1.1:8686/rtp/239.16.10.119:2000
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO61.jpg" group-title="卫视",浙江卫视
+http://10.10.1.1:8686/rtp/239.16.10.5:2000
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO62.jpg" group-title="卫视",东方卫视
+http://10.10.1.1:8686/rtp/239.16.10.7:2000
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO64.jpg" group-title="卫视",北京卫视
+http://10.10.1.1:8686/rtp/239.16.10.10:2000
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO65.jpg" group-title="卫视",广东卫视
+http://10.10.1.1:8686/rtp/239.16.10.104:2000
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO66.jpg" group-title="卫视",黑龙江卫视
+http://10.10.1.1:8686/rtp/239.16.10.105:2000
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO70.jpg" group-title="卫视",陕西卫视
+http://10.10.1.1:8686/rtp/239.16.10.17:2000
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO75.jpg" group-title="卫视",深圳卫视
+http://10.10.1.1:8686/rtp/239.16.10.11:2000
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO76.jpg" group-title="卫视",四川卫视
+http://10.10.1.1:8686/rtp/239.16.10.20:2000
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO77.jpg" group-title="卫视",湖北卫视
+http://10.10.1.1:8686/rtp/239.16.10.21:2000
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO83.jpg" group-title="卫视",东南卫视
+http://10.10.1.1:8686/rtp/239.16.10.16:2000
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO85.jpg" group-title="卫视",广西卫视
+http://10.10.1.1:8686/rtp/239.16.10.18:2000
+#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO88.jpg" group-title="卫视",海南卫视
+http://10.10.1.1:8686/rtp/239.16.10.43:2000
+#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO89.jpg" group-title="卫视",甘肃卫视
+http://10.10.1.1:8686/rtp/239.16.10.114:2000
+#EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO91.jpg" group-title="卫视",金鹰卡通
+http://10.10.1.1:8686/rtp/239.16.10.115:2000
+#EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO92.jpg" group-title="卫视",嘉佳卡通
+http://10.10.1.1:8686/rtp/239.16.10.118:2000
+#EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO95.jpg" group-title="卫视",新疆卫视
+http://10.10.1.1:8686/rtp/239.16.10.27:2000
+#EXTINF:-1 tvg-id="四川卫视4K" tvg-name="四川卫视4K" tvg-logo="http://dx-epg.hnnrtv.com:32779/public/live_logo/20250923/09230926551672542323.jpg" group-title="卫视",四川卫视4K
+http://10.10.1.1:8686/rtp/239.16.11.29:2000
+#EXTINF:-1 tvg-id="山东卫视4K" tvg-name="山东卫视4K" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO67.jpg" group-title="卫视",山东卫视4K
+http://10.10.1.1:8686/rtp/239.16.11.27:2000
+#EXTINF:-1 tvg-id="东方卫视4K" tvg-name="东方卫视4K" tvg-logo="http://dx-epg.hnnrtv.com:32779/public/live_logo/20250923/0923093649950258657.jpg" group-title="卫视",东方卫视4K
+http://10.10.1.1:8686/rtp/239.16.11.24:2000
+#EXTINF:-1 tvg-id="深圳卫视4K" tvg-name="深圳卫视4K" tvg-logo="http://dx-epg.hnnrtv.com:32779/public/live_logo/20250626/06261440141290731377.jpg" group-title="卫视",深圳卫视4K
+http://10.10.1.1:8686/rtp/239.16.11.22:2000
+#EXTINF:-1 tvg-id="北京卫视4K" tvg-name="北京卫视4K" tvg-logo="http://dx-epg.hnnrtv.com:32779/public/live_logo/20250328/03281602561272893261.jpg" group-title="卫视",北京卫视4K
+http://10.10.1.1:8686/rtp/239.16.10.192:2000
+#EXTINF:-1 tvg-id="民生频道" tvg-name="民生频道" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO33.jpg" group-title="省台",民生频道
+http://10.10.1.1:8686/rtp/239.16.10.121:2000
+#EXTINF:-1 tvg-id="法治频道" tvg-name="法治频道" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO34.jpg" group-title="省台",法治频道
+http://10.10.1.1:8686/rtp/239.16.10.122:2000
+#EXTINF:-1 tvg-id="电视剧频道" tvg-name="电视剧频道" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO35.jpg" group-title="省台",电视剧频道
+http://10.10.1.1:8686/rtp/239.16.10.123:2000
+#EXTINF:-1 tvg-id="欢腾购物" tvg-name="欢腾购物" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO37.jpg" group-title="省台",欢腾购物
+http://10.10.1.1:8686/rtp/239.16.10.125:2000
+#EXTINF:-1 tvg-id="都市频道" tvg-name="都市频道" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO32.jpg" group-title="地方",都市频道
+http://10.10.1.1:8686/rtp/239.16.10.120:2000
+#EXTINF:-1 tvg-id="乡村频道" tvg-name="乡村频道" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO39.jpg" group-title="地方",乡村频道
+http://10.10.1.1:8686/rtp/239.16.10.181:2000
+#EXTINF:-1 tvg-id="梨园频道" tvg-name="梨园频道" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO44.jpg" group-title="地方",梨园频道
+http://10.10.1.1:8686/rtp/239.16.10.148:2000
+#EXTINF:-1 tvg-id="中央一套" tvg-name="中央一套" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO1.jpg" group-title="综合",中央一套
+http://10.10.1.1:8686/rtp/239.16.10.1:2000
+#EXTINF:-1 tvg-id="中央二套" tvg-name="中央二套" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO2.jpg" group-title="综合",中央二套
+http://10.10.1.1:8686/rtp/239.16.10.127:2000
+#EXTINF:-1 tvg-id="中央三套" tvg-name="中央三套" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO3.jpg" group-title="综合",中央三套
+http://10.10.1.1:8686/rtp/239.16.10.2:2000
+#EXTINF:-1 tvg-id="中央六套" tvg-name="中央六套" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO6.jpg" group-title="综合",中央六套
+http://10.10.1.1:8686/rtp/239.16.10.101:2000
+#EXTINF:-1 tvg-id="中央八套" tvg-name="中央八套" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO8.jpg" group-title="综合",中央八套
+http://10.10.1.1:8686/rtp/239.16.10.102:2000
+#EXTINF:-1 tvg-id="中央十套" tvg-name="中央十套" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO10.jpg" group-title="综合",中央十套
+http://10.10.1.1:8686/rtp/239.16.10.108:2000
+#EXTINF:-1 tvg-id="中央十一套" tvg-name="中央十一套" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO11.jpg" group-title="综合",中央十一套
+http://10.10.1.1:8686/rtp/239.16.10.109:2000
+#EXTINF:-1 tvg-id="中央音乐" tvg-name="中央音乐" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO15.jpg" group-title="综合",中央音乐
+http://10.10.1.1:8686/rtp/239.16.10.113:2000
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO18.jpg" group-title="综合",CCTV5+
+http://10.10.1.1:8686/rtp/239.16.10.3:2000
+#EXTINF:-1 tvg-id="河南移动电视" tvg-name="河南移动电视" tvg-logo="http://dx-epg.hnnrtv.com:32779/public/live_logo/20210707/07072306111514041955.jpg" group-title="综合",河南移动电视
+http://10.10.1.1:8686/rtp/239.16.10.79:2000
+#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO16.jpg" group-title="综合",CGTN
+http://10.10.1.1:8686/rtp/239.16.10.175:2000
+#EXTINF:-1 tvg-id="新闻频道" tvg-name="新闻频道" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO36.jpg" group-title="综合",新闻频道
+http://10.10.1.1:8686/rtp/239.16.10.124:2000
+#EXTINF:-1 tvg-id="公共频道" tvg-name="公共频道" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO38.jpg" group-title="综合",公共频道
+http://10.10.1.1:8686/rtp/239.16.10.126:2000
+#EXTINF:-1 tvg-id="文物宝库" tvg-name="文物宝库" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO43.jpg" group-title="综合",文物宝库
+http://10.10.1.1:8686/rtp/239.16.10.149:2000
+#EXTINF:-1 tvg-id="武术世界" tvg-name="武术世界" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO45.jpg" group-title="综合",武术世界
+http://10.10.1.1:8686/rtp/239.16.10.150:2000
+#EXTINF:-1 tvg-id="国学频道" tvg-name="国学频道" tvg-logo="http://dx-epg.hnnrtv.com:32779/public/live_logo/20210222/022219183377358037.jpg" group-title="综合",国学频道
+http://10.10.1.1:8686/rtp/239.16.10.217:2000
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO63.jpg" group-title="综合",江苏卫视
+http://10.10.1.1:8686/rtp/239.16.10.8:2000
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO67.jpg" group-title="综合",山东卫视
+http://10.10.1.1:8686/rtp/239.16.10.14:2000
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO68.jpg" group-title="综合",安徽卫视
+http://10.10.1.1:8686/rtp/239.16.10.9:2000
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO69.jpg" group-title="综合",辽宁卫视
+http://10.10.1.1:8686/rtp/239.16.10.29:2000
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO71.jpg" group-title="综合",贵州卫视
+http://10.10.1.1:8686/rtp/239.16.10.15:2000
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO72.jpg" group-title="综合",河北卫视
+http://10.10.1.1:8686/rtp/239.16.10.22:2000
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO73.jpg" group-title="综合",江西卫视
+http://10.10.1.1:8686/rtp/239.16.10.23:2000
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO74.jpg" group-title="综合",湖南卫视
+http://10.10.1.1:8686/rtp/239.16.10.6:2000
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO78.jpg" group-title="综合",天津卫视
+http://10.10.1.1:8686/rtp/239.16.10.30:2000
+#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO79.jpg" group-title="综合",云南卫视
+http://10.10.1.1:8686/rtp/239.16.10.19:2000
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO80.jpg" group-title="综合",重庆卫视
+http://10.10.1.1:8686/rtp/239.16.10.13:2000
+#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO81.jpg" group-title="综合",吉林卫视
+http://10.10.1.1:8686/rtp/239.16.10.28:2000
+#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO82.jpg" group-title="综合",宁夏卫视
+http://10.10.1.1:8686/rtp/239.16.10.26:2000
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO84.jpg" group-title="综合",内蒙古卫视
+http://10.10.1.1:8686/rtp/239.16.10.25:2000
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO86.jpg" group-title="综合",山西卫视
+http://10.10.1.1:8686/rtp/239.16.10.24:2000
+#EXTINF:-1 tvg-id="卡酷动画" tvg-name="卡酷动画" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO93.jpg" group-title="综合",卡酷动画
+http://10.10.1.1:8686/rtp/239.16.10.116:2000
+#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO96.jpg" group-title="综合",西藏卫视
+http://10.10.1.1:8686/rtp/239.16.10.106:2000
+#EXTINF:-1 tvg-id="优漫卡通" tvg-name="优漫卡通" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO98.jpg" group-title="综合",优漫卡通
+http://10.10.1.1:8686/rtp/239.16.10.44:2000
+#EXTINF:-1 tvg-id="北京纪实科教" tvg-name="北京纪实科教" tvg-logo="http://dx-epg.hnnrtv.com:32779/public/live_logo/20241014/10141434181573095771.jpg" group-title="综合",北京纪实科教
+http://10.10.1.1:8686/rtp/239.16.11.16:2000
+#EXTINF:-1 tvg-id="都市剧场" tvg-name="都市剧场" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO16.jpg" group-title="综合",都市剧场
+http://10.10.1.1:8686/rtp/239.16.10.232:2000
+#EXTINF:-1 tvg-id="多彩文体4K" tvg-name="多彩文体4K" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO16.jpg" group-title="综合",多彩文体4K
+http://10.10.1.1:8686/rtp/239.16.10.233:2000
+#EXTINF:-1 tvg-id="东方财经" tvg-name="东方财经" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO16.jpg" group-title="综合",东方财经
+http://10.10.1.1:8686/rtp/239.16.10.235:2000
+#EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO16.jpg" group-title="综合",快乐垂钓
+http://10.10.1.1:8686/rtp/239.16.10.236:2000
+#EXTINF:-1 tvg-id="中国天气" tvg-name="中国天气" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO16.jpg" group-title="综合",中国天气
+http://10.10.1.1:8686/rtp/239.16.10.237:2000
+#EXTINF:-1 tvg-id="游戏风云" tvg-name="游戏风云" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO16.jpg" group-title="综合",游戏风云
+http://10.10.1.1:8686/rtp/239.16.10.241:2000
+#EXTINF:-1 tvg-id="汽摩" tvg-name="汽摩" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO16.jpg" group-title="综合",汽摩
+http://10.10.1.1:8686/rtp/239.16.10.242:2000
+#EXTINF:-1 tvg-id="金色学堂" tvg-name="金色学堂" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO16.jpg" group-title="综合",金色学堂
+http://10.10.1.1:8686/rtp/239.16.10.244:2000
+#EXTINF:-1 tvg-id="优优宝贝" tvg-name="优优宝贝" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO16.jpg" group-title="综合",优优宝贝
+http://10.10.1.1:8686/rtp/239.16.10.246:2000
+#EXTINF:-1 tvg-id="财富天下" tvg-name="财富天下" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO16.jpg" group-title="综合",财富天下
+http://10.10.1.1:8686/rtp/239.16.10.247:2000
+#EXTINF:-1 tvg-id="环球旅游" tvg-name="环球旅游" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO16.jpg" group-title="综合",环球旅游
+http://10.10.1.1:8686/rtp/239.16.10.249:2000
+#EXTINF:-1 tvg-id="中学生" tvg-name="中学生" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO16.jpg" group-title="综合",中学生
+http://10.10.1.1:8686/rtp/239.16.10.252:2000
+#EXTINF:-1 tvg-id="贵州卫视4K" tvg-name="贵州卫视4K" tvg-logo="" group-title="综合",贵州卫视4K
+http://10.10.1.1:8686/rtp/239.16.11.54:2000
+#EXTINF:-1 tvg-id="重庆卫视4K" tvg-name="重庆卫视4K" tvg-logo="" group-title="综合",重庆卫视4K
+http://10.10.1.1:8686/rtp/239.16.11.53:2000
+#EXTINF:-1 tvg-id="江西卫视4K" tvg-name="江西卫视4K" tvg-logo="" group-title="综合",江西卫视4K
+http://10.10.1.1:8686/rtp/239.16.11.52:2000
+#EXTINF:-1 tvg-id="辽宁卫视4K" tvg-name="辽宁卫视4K" tvg-logo="" group-title="综合",辽宁卫视4K
+http://10.10.1.1:8686/rtp/239.16.11.51:2000
+#EXTINF:-1 tvg-id="天津卫视4K" tvg-name="天津卫视4K" tvg-logo="" group-title="综合",天津卫视4K
+http://10.10.1.1:8686/rtp/239.16.11.50:2000
+#EXTINF:-1 tvg-id="湖南卫视4K" tvg-name="湖南卫视4K" tvg-logo="http://dx-epg.hnnrtv.com:32779/public/live_logo/20250923/09230930351940495138.jpg" group-title="综合",湖南卫视4K
+http://10.10.1.1:8686/rtp/239.16.11.28:2000
+#EXTINF:-1 tvg-id="浙江卫视4K" tvg-name="浙江卫视4K" tvg-logo="http://dx-epg.hnnrtv.com:32779/public/live_logo/20250923/0923093203632446450.jpg" group-title="综合",浙江卫视4K
+http://10.10.1.1:8686/rtp/239.16.11.26:2000
+#EXTINF:-1 tvg-id="江苏卫视4K" tvg-name="江苏卫视4K" tvg-logo="http://dx-epg.hnnrtv.com:32779/public/live_logo/20250923/09230936071857223084.jpg" group-title="综合",江苏卫视4K
+http://10.10.1.1:8686/rtp/239.16.11.25:2000
+#EXTINF:-1 tvg-id="广东卫视4K" tvg-name="广东卫视4K" tvg-logo="http://dx-epg.hnnrtv.com:32779/public/live_logo/20250626/06261439481354834431.jpg" group-title="综合",广东卫视4K
+http://10.10.1.1:8686/rtp/239.16.11.23:2000
+#EXTINF:-1 tvg-id="动漫秀场" tvg-name="动漫秀场" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO16.jpg" group-title="付费",动漫秀场
+http://10.10.1.1:8686/rtp/239.16.10.234:2000
+#EXTINF:-1 tvg-id="发现之旅" tvg-name="发现之旅" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO16.jpg" group-title="付费",发现之旅
+http://10.10.1.1:8686/rtp/239.16.10.238:2000
+#EXTINF:-1 tvg-id="四海钓鱼" tvg-name="四海钓鱼" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO16.jpg" group-title="付费",四海钓鱼
+http://10.10.1.1:8686/rtp/239.16.10.239:2000
+#EXTINF:-1 tvg-id="乐游" tvg-name="乐游" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO16.jpg" group-title="付费",乐游
+http://10.10.1.1:8686/rtp/239.16.10.240:2000
+#EXTINF:-1 tvg-id="智力体育" tvg-name="智力体育" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO16.jpg" group-title="付费",智力体育
+http://10.10.1.1:8686/rtp/239.16.10.243:2000
+#EXTINF:-1 tvg-id="书画" tvg-name="书画" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO16.jpg" group-title="付费",书画
+http://10.10.1.1:8686/rtp/239.16.10.248:2000
+#EXTINF:-1 tvg-id="老故事" tvg-name="老故事" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO16.jpg" group-title="付费",老故事
+http://10.10.1.1:8686/rtp/239.16.10.251:2000
+#EXTINF:-1 tvg-id="金鹰纪实" tvg-name="金鹰纪实" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO16.jpg" group-title="付费",金鹰纪实
+http://10.10.1.1:8686/rtp/239.16.10.253:2000
+#EXTINF:-1 tvg-id="法治天地" tvg-name="法治天地" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO16.jpg" group-title="付费",法治天地
+http://10.10.1.1:8686/rtp/239.16.10.254:2000
