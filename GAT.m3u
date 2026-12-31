@@ -233,3 +233,9 @@ https://lbs-us1.suprememastertv.com/720p.m3u8
 http://31.43.191.125:8080/restream/restream/34623
 #EXTINF:-1 group-title="台湾",中天新闻
 http://app.kds666.top:5566/api.php?id=1&s=3
+#EXTINF:-1 group-title="香港",天映经典
+https://cdn3.indevs.in/stream/live/ccm/
+#EXTINF:-1 group-title="台湾",龙华洋片
+https://8.fast.hidns.vip/163189/lhyp
+#EXTINF:-1 group-title="台湾",龙华电影
+https://8.fast.hidns.vip/163189/lhdy
