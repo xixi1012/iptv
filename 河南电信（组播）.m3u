@@ -207,5 +207,7 @@ http://10.10.1.1:8686/rtp/239.16.10.251:2000
 http://10.10.1.1:8686/rtp/239.16.10.253:2000
 #EXTINF:-1 tvg-id="法治天地" tvg-name="法治天地" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO16.jpg" group-title="付费",法治天地
 http://10.10.1.1:8686/rtp/239.16.10.254:2000
+#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO90.jpg" group-title="卫视",青海卫视
+http://10.10.1.1:8686/rtp/239.16.20.101:11010
 #EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO16.jpg" group-title="综合",CGTN
 http://10.10.1.1:8686/rtp/239.16.10.175:2000
