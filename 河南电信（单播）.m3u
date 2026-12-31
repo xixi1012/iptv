@@ -1,26 +1,74 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="中央一套" tvg-name="中央一套" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO1.jpg" group-title="综合",中央一套
+http://222.85.69.6/PLTV/88888888/224/3221227279/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="中央二套" tvg-name="中央二套" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO2.jpg" group-title="综合",中央二套
+http://222.85.69.6/PLTV/88888888/224/3221227049/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="中央三套" tvg-name="中央三套" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO3.jpg" group-title="综合",中央三套
+http://222.85.69.6/PLTV/88888888/224/3221227053/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-id="中央四套" tvg-name="中央四套" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO4.jpg" group-title="央视",中央四套
 http://222.85.69.6/PLTV/88888888/224/3221227050/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-id="中央五套" tvg-name="中央五套" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO5.jpg" group-title="央视",中央五套
 http://222.85.69.6/PLTV/88888888/224/3221227047/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO18.jpg" group-title="综合",CCTV5+
+http://222.85.69.6/PLTV/88888888/224/3221227220/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="中央六套" tvg-name="中央六套" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO6.jpg" group-title="综合",中央六套
+http://222.85.69.6/PLTV/88888888/224/3221227046/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-id="中央七套" tvg-name="中央七套" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO7.jpg" group-title="央视",中央七套
 http://222.85.69.6/PLTV/88888888/224/3221227084/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="中央八套" tvg-name="中央八套" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO8.jpg" group-title="综合",中央八套
+http://222.85.69.6/PLTV/88888888/224/3221227081/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-id="中央九套" tvg-name="中央九套" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO9.jpg" group-title="央视",中央九套
 http://222.85.69.6/PLTV/88888888/224/3221227078/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="中央十套" tvg-name="中央十套" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO10.jpg" group-title="综合",中央十套
+http://222.85.69.6/PLTV/88888888/224/3221227043/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="中央十一套" tvg-name="中央十一套" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO11.jpg" group-title="综合",中央十一套
+http://222.85.69.6/PLTV/88888888/224/3221227040/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-id="中央十二套" tvg-name="中央十二套" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO12.jpg" group-title="央视",中央十二套
 http://222.85.69.6/PLTV/88888888/224/3221227044/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-id="中央新闻" tvg-name="中央新闻" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO13.jpg" group-title="央视",中央新闻
 http://222.85.69.6/PLTV/88888888/224/3221227041/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-id="中央少儿" tvg-name="中央少儿" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO14.jpg" group-title="央视",中央少儿
 http://222.85.69.6/PLTV/88888888/224/3221227038/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="CCTV16-4K" tvg-name="CCTV16-4K" tvg-logo="http://dx-epg.hnnrtv.com:32779/telecomS/live_logo/20220125/0125000608593040787.jpg" group-title="央视",CCTV16-4K
-http://222.85.69.6/PLTV/88888888/224/3221227280/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="中央音乐" tvg-name="中央音乐" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO15.jpg" group-title="综合",中央音乐
+http://222.85.69.6/PLTV/88888888/224/3221227037/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-id="中央十七套" tvg-name="中央十七套" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO17.jpg" group-title="央视",中央十七套
 http://222.85.69.6/PLTV/88888888/224/3221227072/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-id="中国教育-1" tvg-name="中国教育-1" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO19.jpg" group-title="央视",中国教育-1
 http://222.85.69.6/PLTV/88888888/224/3221227034/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-id="CCTV-4K" tvg-name="CCTV-4K" tvg-logo="http://dx-epg.hnnrtv.com:32779/public/live_logo/20240315/03151053091006168908.jpg" group-title="央视",CCTV-4K
 http://222.85.69.6/PLTV/88888888/224/3221227244/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="CCTV16-4K" tvg-name="CCTV16-4K" tvg-logo="http://dx-epg.hnnrtv.com:32779/telecomS/live_logo/20220125/0125000608593040787.jpg" group-title="央视",CCTV16-4K
+http://222.85.69.6/PLTV/88888888/224/3221227280/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="四川卫视4K" tvg-name="四川卫视4K" tvg-logo="http://dx-epg.hnnrtv.com:32779/public/live_logo/20250923/09230926551672542323.jpg" group-title="卫视",四川卫视4K
+http://222.85.69.6/PLTV/88888888/224/3221227333/index.m3u8?servicetype=1
+#EXTINF:-1 tvg-id="山东卫视4K" tvg-name="山东卫视4K" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO67.jpg" group-title="卫视",山东卫视4K
+http://222.85.69.6/PLTV/88888888/224/3221227274/index.m3u8?servicetype=1
+#EXTINF:-1 tvg-id="东方卫视4K" tvg-name="东方卫视4K" tvg-logo="http://dx-epg.hnnrtv.com:32779/public/live_logo/20250923/0923093649950258657.jpg" group-title="卫视",东方卫视4K
+http://222.85.69.6/PLTV/88888888/224/3221227271/index.m3u8?servicetype=1
+#EXTINF:-1 tvg-id="深圳卫视4K" tvg-name="深圳卫视4K" tvg-logo="http://dx-epg.hnnrtv.com:32779/public/live_logo/20250626/06261440141290731377.jpg" group-title="卫视",深圳卫视4K
+http://222.85.69.6/PLTV/88888888/224/3221227260/371125761.smil/index.m3u8?fmt=ts2hls&servicetype=1
+#EXTINF:-1 tvg-id="北京卫视4K" tvg-name="北京卫视4K" tvg-logo="http://dx-epg.hnnrtv.com:32779/public/live_logo/20250328/03281602561272893261.jpg" group-title="卫视",北京卫视4K
+http://222.85.69.6/PLTV/88888888/224/3221227083/10000100000000060000000001801785_0.smil/index.m3u8?fmt=ts2hls&servicetype=1
+#EXTINF:-1 tvg-id="多彩文体4K" tvg-name="多彩文体4K" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO16.jpg" group-title="综合",多彩文体4K
+http://222.85.69.6/PLTV/88888888/224/3221227134/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="贵州卫视4K" tvg-name="贵州卫视4K" tvg-logo="" group-title="综合",贵州卫视4K
+http://222.85.69.6/PLTV/88888888/224/3221227283/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="重庆卫视4K" tvg-name="重庆卫视4K" tvg-logo="" group-title="综合",重庆卫视4K
+http://222.85.69.6/PLTV/88888888/224/3221227342/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="江西卫视4K" tvg-name="江西卫视4K" tvg-logo="" group-title="综合",江西卫视4K
+http://222.85.69.6/PLTV/88888888/224/3221227287/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="辽宁卫视4K" tvg-name="辽宁卫视4K" tvg-logo="" group-title="综合",辽宁卫视4K
+http://222.85.69.6/PLTV/88888888/224/3221227339/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="天津卫视4K" tvg-name="天津卫视4K" tvg-logo="" group-title="综合",天津卫视4K
+http://222.85.69.6/PLTV/88888888/224/3221227284/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="湖南卫视4K" tvg-name="湖南卫视4K" tvg-logo="http://dx-epg.hnnrtv.com:32779/public/live_logo/20250923/09230930351940495138.jpg" group-title="综合",湖南卫视4K
+http://222.85.69.6/PLTV/88888888/224/3221227278/index.m3u8?servicetype=1
+#EXTINF:-1 tvg-id="浙江卫视4K" tvg-name="浙江卫视4K" tvg-logo="http://dx-epg.hnnrtv.com:32779/public/live_logo/20250923/0923093203632446450.jpg" group-title="综合",浙江卫视4K
+http://222.85.69.6/PLTV/88888888/224/3221227275/index.m3u8?servicetype=1
+#EXTINF:-1 tvg-id="江苏卫视4K" tvg-name="江苏卫视4K" tvg-logo="http://dx-epg.hnnrtv.com:32779/public/live_logo/20250923/09230936071857223084.jpg" group-title="综合",江苏卫视4K
+http://222.85.69.6/PLTV/88888888/224/3221227330/index.m3u8?servicetype=1
+#EXTINF:-1 tvg-id="广东卫视4K" tvg-name="广东卫视4K" tvg-logo="http://dx-epg.hnnrtv.com:32779/public/live_logo/20250626/06261439481354834431.jpg" group-title="综合",广东卫视4K
+http://222.85.69.6/PLTV/88888888/224/3221227318/371125774.smil/index.m3u8?fmt=ts2hls&servicetype=1
 #EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO31.jpg" group-title="卫视",河南卫视
 http://222.85.69.6/PLTV/88888888/224/3221226984/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO61.jpg" group-title="卫视",浙江卫视
@@ -55,16 +103,6 @@ http://222.85.69.6/PLTV/88888888/224/3221227012/index.m3u8?icpid=88888888&servic
 http://222.85.69.6/PLTV/88888888/224/3221226995/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO95.jpg" group-title="卫视",新疆卫视
 http://222.85.69.6/PLTV/88888888/224/3221227009/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="四川卫视4K" tvg-name="四川卫视4K" tvg-logo="http://dx-epg.hnnrtv.com:32779/public/live_logo/20250923/09230926551672542323.jpg" group-title="卫视",四川卫视4K
-http://222.85.69.6/PLTV/88888888/224/3221227333/index.m3u8?servicetype=1
-#EXTINF:-1 tvg-id="山东卫视4K" tvg-name="山东卫视4K" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO67.jpg" group-title="卫视",山东卫视4K
-http://222.85.69.6/PLTV/88888888/224/3221227274/index.m3u8?servicetype=1
-#EXTINF:-1 tvg-id="东方卫视4K" tvg-name="东方卫视4K" tvg-logo="http://dx-epg.hnnrtv.com:32779/public/live_logo/20250923/0923093649950258657.jpg" group-title="卫视",东方卫视4K
-http://222.85.69.6/PLTV/88888888/224/3221227271/index.m3u8?servicetype=1
-#EXTINF:-1 tvg-id="深圳卫视4K" tvg-name="深圳卫视4K" tvg-logo="http://dx-epg.hnnrtv.com:32779/public/live_logo/20250626/06261440141290731377.jpg" group-title="卫视",深圳卫视4K
-http://222.85.69.6/PLTV/88888888/224/3221227260/371125761.smil/index.m3u8?fmt=ts2hls&servicetype=1
-#EXTINF:-1 tvg-id="北京卫视4K" tvg-name="北京卫视4K" tvg-logo="http://dx-epg.hnnrtv.com:32779/public/live_logo/20250328/03281602561272893261.jpg" group-title="卫视",北京卫视4K
-http://222.85.69.6/PLTV/88888888/224/3221227083/10000100000000060000000001801785_0.smil/index.m3u8?fmt=ts2hls&servicetype=1
 #EXTINF:-1 tvg-id="民生频道" tvg-name="民生频道" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO33.jpg" group-title="省台",民生频道
 http://222.85.69.6/PLTV/88888888/224/3221226994/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-id="法治频道" tvg-name="法治频道" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO34.jpg" group-title="省台",法治频道
@@ -79,28 +117,8 @@ http://222.85.69.6/PLTV/88888888/224/3221226974/index.m3u8?icpid=88888888&servic
 http://222.85.69.6/PLTV/88888888/224/3221226986/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-id="梨园频道" tvg-name="梨园频道" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO44.jpg" group-title="地方",梨园频道
 http://222.85.69.6/PLTV/88888888/224/3221226996/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="中央一套" tvg-name="中央一套" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO1.jpg" group-title="综合",中央一套
-http://222.85.69.6/PLTV/88888888/224/3221227279/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="中央二套" tvg-name="中央二套" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO2.jpg" group-title="综合",中央二套
-http://222.85.69.6/PLTV/88888888/224/3221227049/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="中央三套" tvg-name="中央三套" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO3.jpg" group-title="综合",中央三套
-http://222.85.69.6/PLTV/88888888/224/3221227053/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="中央六套" tvg-name="中央六套" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO6.jpg" group-title="综合",中央六套
-http://222.85.69.6/PLTV/88888888/224/3221227046/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="中央八套" tvg-name="中央八套" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO8.jpg" group-title="综合",中央八套
-http://222.85.69.6/PLTV/88888888/224/3221227081/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="中央十套" tvg-name="中央十套" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO10.jpg" group-title="综合",中央十套
-http://222.85.69.6/PLTV/88888888/224/3221227043/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="中央十一套" tvg-name="中央十一套" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO11.jpg" group-title="综合",中央十一套
-http://222.85.69.6/PLTV/88888888/224/3221227040/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="中央音乐" tvg-name="中央音乐" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO15.jpg" group-title="综合",中央音乐
-http://222.85.69.6/PLTV/88888888/224/3221227037/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO18.jpg" group-title="综合",CCTV5+
-http://222.85.69.6/PLTV/88888888/224/3221227220/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-id="河南移动电视" tvg-name="河南移动电视" tvg-logo="http://dx-epg.hnnrtv.com:32779/public/live_logo/20210707/07072306111514041955.jpg" group-title="综合",河南移动电视
 http://222.85.69.6/PLTV/88888888/224/3221227216/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO16.jpg" group-title="综合",CGTN
-http://222.85.69.6/PLTV/88888888/224/3221227075/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-id="新闻频道" tvg-name="新闻频道" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO36.jpg" group-title="综合",新闻频道
 http://222.85.69.6/PLTV/88888888/224/3221226997/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-id="公共频道" tvg-name="公共频道" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO38.jpg" group-title="综合",公共频道
@@ -151,8 +169,6 @@ http://222.85.69.6/PLTV/88888888/224/3221227031/index.m3u8?icpid=88888888&servic
 http://222.85.69.6/PLTV/88888888/224/3221227250/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-id="都市剧场" tvg-name="都市剧场" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO16.jpg" group-title="综合",都市剧场
 http://222.85.69.6/PLTV/88888888/224/3221227127/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="多彩文体4K" tvg-name="多彩文体4K" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO16.jpg" group-title="综合",多彩文体4K
-http://222.85.69.6/PLTV/88888888/224/3221227134/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-id="东方财经" tvg-name="东方财经" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO16.jpg" group-title="综合",东方财经
 http://222.85.69.6/PLTV/88888888/224/3221227141/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO16.jpg" group-title="综合",快乐垂钓
@@ -173,24 +189,6 @@ http://222.85.69.6/PLTV/88888888/224/3221227195/index.m3u8?icpid=88888888&servic
 http://222.85.69.6/PLTV/88888888/224/3221227192/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-id="中学生" tvg-name="中学生" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO16.jpg" group-title="综合",中学生
 http://222.85.69.6/PLTV/88888888/224/3221227189/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="贵州卫视4K" tvg-name="贵州卫视4K" tvg-logo="" group-title="综合",贵州卫视4K
-http://222.85.69.6/PLTV/88888888/224/3221227283/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="重庆卫视4K" tvg-name="重庆卫视4K" tvg-logo="" group-title="综合",重庆卫视4K
-http://222.85.69.6/PLTV/88888888/224/3221227342/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="江西卫视4K" tvg-name="江西卫视4K" tvg-logo="" group-title="综合",江西卫视4K
-http://222.85.69.6/PLTV/88888888/224/3221227287/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="辽宁卫视4K" tvg-name="辽宁卫视4K" tvg-logo="" group-title="综合",辽宁卫视4K
-http://222.85.69.6/PLTV/88888888/224/3221227339/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="天津卫视4K" tvg-name="天津卫视4K" tvg-logo="" group-title="综合",天津卫视4K
-http://222.85.69.6/PLTV/88888888/224/3221227284/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="湖南卫视4K" tvg-name="湖南卫视4K" tvg-logo="http://dx-epg.hnnrtv.com:32779/public/live_logo/20250923/09230930351940495138.jpg" group-title="综合",湖南卫视4K
-http://222.85.69.6/PLTV/88888888/224/3221227278/index.m3u8?servicetype=1
-#EXTINF:-1 tvg-id="浙江卫视4K" tvg-name="浙江卫视4K" tvg-logo="http://dx-epg.hnnrtv.com:32779/public/live_logo/20250923/0923093203632446450.jpg" group-title="综合",浙江卫视4K
-http://222.85.69.6/PLTV/88888888/224/3221227275/index.m3u8?servicetype=1
-#EXTINF:-1 tvg-id="江苏卫视4K" tvg-name="江苏卫视4K" tvg-logo="http://dx-epg.hnnrtv.com:32779/public/live_logo/20250923/09230936071857223084.jpg" group-title="综合",江苏卫视4K
-http://222.85.69.6/PLTV/88888888/224/3221227330/index.m3u8?servicetype=1
-#EXTINF:-1 tvg-id="广东卫视4K" tvg-name="广东卫视4K" tvg-logo="http://dx-epg.hnnrtv.com:32779/public/live_logo/20250626/06261439481354834431.jpg" group-title="综合",广东卫视4K
-http://222.85.69.6/PLTV/88888888/224/3221227318/371125774.smil/index.m3u8?fmt=ts2hls&servicetype=1
 #EXTINF:-1 tvg-id="动漫秀场" tvg-name="动漫秀场" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO16.jpg" group-title="付费",动漫秀场
 http://222.85.69.6/PLTV/88888888/224/3221227131/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-id="发现之旅" tvg-name="发现之旅" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO16.jpg" group-title="付费",发现之旅
@@ -209,3 +207,5 @@ http://222.85.69.6/PLTV/88888888/224/3221227173/index.m3u8?icpid=88888888&servic
 http://222.85.69.6/PLTV/88888888/224/3221227154/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-id="法治天地" tvg-name="法治天地" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO16.jpg" group-title="付费",法治天地
 http://222.85.69.6/PLTV/88888888/224/3221227170/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="http://dx-epg.hnnrtv.com:32779/img/channelLogo/CHLOGO16.jpg" group-title="综合",CGTN
+http://222.85.69.6/PLTV/88888888/224/3221227075/index.m3u8?icpid=88888888&servicetype=1
